@@ -1,0 +1,8 @@
+distinct D values across all memo blocks (must be exactly 1): 1
+D = 63df9c4dc44ff3348e4a6770d893f89a
+valid PKCS#7 padding: True
+
+PRIVATE // prize vault release code
+code: Shaastra{no.inverse.no.nonlinearity.no.secret.a6d3}
+do not forward.
+
